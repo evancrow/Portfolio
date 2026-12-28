@@ -8,7 +8,7 @@ export const education: Entry[] = [
     title: "Northeastern University",
     subheader: "B.S. Computer Science & Economics",
     accent: "rgb(201, 51, 52)",
-    description: "Graduating December 2026",
+    description: "Graduated Winter 2026",
     location: "Boston, Massachusetts",
     dates: [{ start: "Sep 2022", end: "Dec 2026" }],
   },

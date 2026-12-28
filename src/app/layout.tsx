@@ -19,9 +19,11 @@ const newsreader = Newsreader({
 
 /** `cover` lets content reach under notches/home-indicators, with `env(safe-area-inset-*)`
  * padding pulling anything that needs to clear of them back in — the footer's dome and credit
- * line, in particular. */
+ * line, in particular. `only light` opts out of browsers' auto dark mode, which repaints the paper
+ * but leaves the ink dark. */
 export const viewport: Viewport = {
   viewportFit: "cover",
+  colorScheme: "only light",
 };
 
 export const metadata: Metadata = {

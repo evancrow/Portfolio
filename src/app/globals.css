@@ -28,6 +28,7 @@
   }
 
   html {
+    color-scheme: only light;
     scroll-behavior: smooth;
     overflow-x: hidden;
     /* Required by the footer's overscroll reveal: left on, both bounces would run at once and
